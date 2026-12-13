@@ -1,0 +1,191 @@
+{
+  "vision": {
+    "label": "Vision",
+    "title": "Who does the thinking?",
+    "intro": "An answer can arrive in seconds. Our question is what happens to the learner’s own reasoning when help is always within reach.",
+    "image": "discussion",
+    "sections": [
+      {
+        "title": "Leave room for a first idea",
+        "body": "Think of a ball travelling in an arc. At the highest point, does it stop? Before anyone offers an explanation, a student deserves a moment to sketch the path and make a prediction."
+      },
+      {
+        "title": "Give AI a specific job",
+        "body": "A useful prompt might ask the student to draw separate arrows for motion across and motion up. The student still has to decide which arrow changes and explain why."
+      },
+      {
+        "title": "Bring the question back to people",
+        "body": "A lecturer can hear two different meanings behind the word “stops”. We want to make space for that kind of judgment wherever people use AI to learn, solve problems or make decisions."
+      }
+    ]
+  },
+  "how-it-works": {
+    "label": "How it works",
+    "title": "From one attempt to the next lesson",
+    "intro": "Follow a physics question from the lecturer’s first sketch to a classroom discussion. This example illustrates how CogAIt is designed to support each step.",
+    "image": "lecturer",
+    "sections": [
+      {
+        "title": "Begin with a prediction",
+        "body": "A lecturer draws a ball thrown upwards and forwards, with air resistance ignored. Students mark the highest point, sketch the velocity there and explain their choice in a sentence."
+      },
+      {
+        "title": "Make the hint count",
+        "body": "If a student draws no arrow at the top, an AI prompt can ask what happens to the ball’s horizontal motion. A second sketch gives the student a chance to revise the explanation."
+      },
+      {
+        "title": "Choose what to revisit",
+        "body": "A lecturer can compare the two sketches and ask what changed. If the distinction between vertical and horizontal motion still feels uncertain, the next lesson can start with a different throw."
+      }
+    ]
+  },
+  "students": {
+    "label": "Students",
+    "title": "Start with your best guess",
+    "intro": "You can have a good reason for a wrong answer. Put it into words, ask for a hint and find out which part you would change.",
+    "image": "library",
+    "sections": [
+      {
+        "title": "Draw what you think happens",
+        "body": "Imagine throwing a ball up and across a field. Ignore air resistance. At the top of its path, would you draw an arrow pointing up, sideways, down, or no arrow at all? Explain your choice."
+      },
+      {
+        "title": "Ask for one clue",
+        "body": "Try this question if you’re stuck. A friend films the throw from above. Would the ball appear to pause as it reaches its highest point? Use that view to check your drawing."
+      },
+      {
+        "title": "Try a second throw on your own",
+        "body": "Now throw the ball straight up. What changes at the top this time? Cover the hint and explain the difference to a classmate using your two sketches."
+      }
+    ]
+  },
+  "lecturers": {
+    "label": "Lecturers",
+    "title": "What did they mean by “stops”?",
+    "intro": "Two students can write the same answer for different reasons. A short explanation alongside the answer gives you a place to start the next discussion.",
+    "image": "lecture",
+    "sections": [
+      {
+        "title": "Ask for a drawing and a reason",
+        "body": "For an angled throw without air resistance, ask students to draw the velocity at the top. One student may mean that the ball stops rising. Another may believe that all motion stops."
+      },
+      {
+        "title": "Read revisions in context",
+        "body": "Look at the first attempt, the hint and the revised explanation together. A student who draws a horizontal arrow after a prompt may still need a chance to explain what keeps the ball moving forwards."
+      },
+      {
+        "title": "Plan a follow-up",
+        "body": "Try an exit question that compares an angled throw with a vertical one. Ask students to work independently, then decide whether to revisit velocity components with the whole class or a smaller group."
+      }
+    ]
+  },
+  "institutions": {
+    "label": "Institutions",
+    "title": "A closer look at one batch",
+    "intro": "For coaching groups and academic heads, a pilot can begin with a single question about the support students receive between one class and the next.",
+    "image": "class",
+    "sections": [
+      {
+        "title": "Start with a lecturer’s concern",
+        "body": "A JEE or NEET physics lecturer might notice that students solve familiar projectile questions but struggle to explain a new diagram. That observation gives the department a specific teaching problem to explore."
+      },
+      {
+        "title": "Keep the work manageable",
+        "body": "Choose one assignment that already fits the timetable. Agree when students can request help, what the lecturer will review and how much preparation time the department can set aside."
+      },
+      {
+        "title": "Decide what would justify another batch",
+        "body": "Academic heads and lecturers can review independent follow-up work alongside teacher workload and student feedback. Before expanding, discuss which parts were useful, which were difficult and what another batch would need."
+      }
+    ]
+  },
+  "demo": {
+    "label": "Classroom demo",
+    "title": "One question, two perspectives",
+    "intro": "This illustrated walkthrough follows a student and a lecturer through the same physics assignment. The interactive classroom simulator is planned for a future release.",
+    "image": "student",
+    "sections": [
+      {
+        "title": "From the student’s desk",
+        "body": "“I thought the ball stopped at the top because it was about to come down.” A prompt asks the student to consider sideways motion. The student adds a horizontal arrow and explains the change."
+      },
+      {
+        "title": "From the lecturer’s desk",
+        "body": "The lecturer sees a reason to ask a second question. What if the ball had been thrown straight up? Comparing the two throws gives the student a fresh chance to explain the role of horizontal motion."
+      }
+    ]
+  },
+  "research": {
+    "label": "Research",
+    "title": "What can an attempt tell us?",
+    "intro": "We’re exploring how questions, hints and independent practice fit together. These examples illustrate ideas we want to test and the limits of what we can infer.",
+    "image": "library",
+    "sections": [
+      {
+        "title": "Socratic questioning",
+        "body": "Compare a direct explanation with a question that invites a prediction. After either approach, ask the student to explain a new case in their own words. Which parts of the explanation carry over?"
+      },
+      {
+        "title": "Reliance on AI",
+        "body": "A correct answer after a hint tells us what happened with help available. To explore independence, we would also need a comparable task without help and a sense of what the student knew beforehand."
+      },
+      {
+        "title": "Interpreting learning signals",
+        "body": "A revision shows that an answer changed. A hint request shows that someone asked for help. Either could reflect curiosity, confusion or a quick check. We would compare these observations with student explanations and lecturer judgment before drawing conclusions."
+      }
+    ]
+  },
+  "pilots": {
+    "label": "Institutional pilots",
+    "title": "What would you like to learn?",
+    "intro": "Lecturers, department heads and coaching groups can bring a classroom question to CogAIt. Together we can define a trial that fits the students, subject and timetable.",
+    "image": "students",
+    "sections": [
+      {
+        "title": "Bring one assignment",
+        "body": "Choose a topic where you often wonder how students reached their answers. In the first conversation, walk us through the task, the help students usually receive and how you follow up."
+      },
+      {
+        "title": "Agree on the trial together",
+        "body": "We’ll discuss the participating batch, the lecturer’s role, timing and how to review the experience. Your institution and CogAIt agree on the goals, scope and responsibilities before a trial begins."
+      }
+    ]
+  },
+  "media": {
+    "label": "Institutional walkthrough",
+    "title": "How a CogAIt pilot works",
+    "intro": "Follow a physics batch from enrolment to the first assignment, then see how leaders can decide whether to expand the pilot."
+  },
+  "about": {
+    "label": "About",
+    "title": "Why we’re building CogAIt",
+    "intro": "We want people to keep asking questions, testing ideas and making their own judgments as AI becomes part of everyday learning. We’re starting in the classroom.",
+    "image": "students",
+    "sections": [
+      {
+        "title": "Why start with assignments?",
+        "body": "Between setting a problem and marking it, a lecturer may miss the moment when a student changes their mind. We’re interested in that moment and what a student can tell us about it."
+      },
+      {
+        "title": "What we want to learn from educators",
+        "body": "When does a hint help a student take the next step? Which parts of an attempt are worth a lecturer’s time? We’re inviting educators to shape how we explore these questions in their own classrooms."
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Tell us about your classroom",
+    "intro": "Whether you teach one batch or coordinate several centres, start with a moment in your teaching week when you wish you knew more about students’ reasoning.",
+    "image": "lecture",
+    "sections": [
+      {
+        "title": "Introduce your teaching context",
+        "body": "Include your institution, your role, the subject and the level you teach. An approximate batch size helps us picture the setting. A general description is enough, so please leave out student names and records."
+      },
+      {
+        "title": "Share a question for the first conversation",
+        "body": "You might want to understand how students use hints during homework or decide what to revisit in the next class. Tell us what you already try and where you’d welcome a closer look."
+      }
+    ]
+  }
+}

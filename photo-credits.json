@@ -1,0 +1,33 @@
+{
+  "license": "https://unsplash.com/license",
+  "photos": {
+    "discussion.webp": {
+      "photographer": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/9faEJgSvmjc"
+    },
+    "student.webp": {
+      "photographer": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/NKr9f2t8Lgk"
+    },
+    "lecturer.webp": {
+      "photographer": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/vyuiyIyboc0"
+    },
+    "lecture.webp": {
+      "photographer": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/9aDUzd9R8ts"
+    },
+    "students.webp": {
+      "photographer": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/NGLWZV4xOPg"
+    },
+    "library.webp": {
+      "photographer": "Sanket Mishra",
+      "source": "https://unsplash.com/photos/r11DL_vyJ7I"
+    },
+    "class.webp": {
+      "photographer": "CIMT Hooghly",
+      "source": "https://unsplash.com/photos/I4lLt9g8i3k"
+    }
+  }
+}

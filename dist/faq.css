@@ -1,0 +1,167 @@
+#questions {
+  color: #101932;
+  scroll-margin-top: 7rem;
+}
+
+#questions [hidden] {
+  display: none;
+}
+
+#questions .faq-heading,
+#questions .faq-topics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#questions .faq-heading {
+  justify-content: space-between;
+}
+
+#questions h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+#questions .faq-search {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  width: min(100%, 19rem);
+  min-height: 48px;
+  padding-inline: 1rem;
+  border: 1px solid #d7d9e4;
+  border-radius: 2rem;
+  color: #565e75;
+  box-sizing: border-box;
+}
+
+#questions input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #101932;
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+}
+
+#questions input::placeholder {
+  color: #565e75;
+}
+
+#questions .faq-topics {
+  gap: .5rem;
+  margin-block: 1.65rem;
+}
+
+#questions button {
+  min-height: 44px;
+  padding: .6rem 1.1rem;
+  background: #f2f0ff;
+  color: #4334a6;
+  border: 0;
+  border-radius: 2rem;
+  font: inherit;
+  font-size: .95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#questions button:hover {
+  background: #e4dfff;
+}
+
+#questions button[aria-pressed="true"] {
+  background: #5b44db;
+  color: white;
+}
+
+#questions .faq-search:focus-within,
+#questions :is(summary, button):focus-visible {
+  outline: 2px solid #5b44db;
+  outline-offset: 3px;
+}
+
+#questions .faq-list {
+  border-top: 1px solid #dee0ea;
+}
+
+#questions details {
+  border-bottom: 1px solid #dee0ea;
+}
+
+#questions summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.35rem;
+  cursor: pointer;
+  list-style: none;
+  font-size: clamp(1.08rem, 1.65vw, 1.35rem);
+  font-weight: 600;
+  letter-spacing: -.02em;
+  line-height: 1.35;
+}
+
+#questions summary::-webkit-details-marker {
+  display: none;
+}
+
+#questions summary::after {
+  content: "";
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-inline: .5rem;
+  background:
+    linear-gradient(#5b44db 0 0) center / 100% 2px no-repeat,
+    linear-gradient(#5b44db 0 0) center / 2px 100% no-repeat;
+}
+
+#questions details[open] summary::after {
+  background-size: 100% 2px, 0 0;
+}
+
+#questions summary:hover,
+#questions details[open] summary {
+  color: #5b44db;
+}
+
+#questions p {
+  max-width: 68ch;
+  margin: 0 0 1.5rem;
+  color: #444e66;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+#questions .faq-empty {
+  padding-block: 2rem;
+}
+
+#questions .faq-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 640px) {
+  #questions .faq-search {
+    width: 100%;
+  }
+
+  #questions .faq-topics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
